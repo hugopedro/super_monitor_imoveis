@@ -1,0 +1,1382 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b7a75'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='17' font-weight='bold' fill='white'%3EN%3C/text%3E%3C/svg%3E">
+  <title>Opinião Neon · Top 15 Apartamentos Prioritários em Praia Grande até R$ 420 mil</title>
+  <style>
+    :root {
+      --bg: #f3f6f8;
+      --surface: #ffffff;
+      --surface-soft: #eef5f5;
+      --ink: #11222c;
+      --ink-muted: #526570;
+      --line: #d6e1e6;
+      --navy-deep: #0a1f2b;
+      --navy-mid: #103647;
+      --accent: #0b7a75;
+      --accent-hover: #085c58;
+      --accent-soft: #e2f3f1;
+      --amber: #b87b14;
+      --amber-soft: #fff8e6;
+      --amber-line: #ebd194;
+      --danger: #9f1239;
+      --danger-soft: #fff1f2;
+      --danger-line: #fecdd3;
+      --radius-card: 14px;
+      --radius-ctrl: 8px;
+      --shadow: 0 8px 26px rgba(10, 31, 43, 0.06);
+      --shadow-lg: 0 14px 36px rgba(10, 31, 43, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .num { font-variant-numeric: tabular-nums; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-mid) 62%, #135061 100%);
+      color: #fff;
+      padding: 44px max(22px, calc((100vw - 1220px) / 2)) 62px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .eyebrow {
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #8ce3d9;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: clamp(1.85rem, 4vw, 2.95rem);
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin: 0 0 12px;
+      max-width: 880px;
+    }
+    .hero p.lead {
+      margin: 0 0 22px;
+      max-width: 780px;
+      color: #d4e6eb;
+      font-size: 1rem;
+    }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.83rem;
+      font-weight: 650;
+      white-space: nowrap;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .nav-pill:hover { background: rgba(255, 255, 255, 0.22); transform: translateY(-1px); }
+    .nav-pill.primary {
+      background: #fff;
+      color: var(--navy-deep);
+      border-color: #fff;
+      font-weight: 750;
+    }
+    .nav-pill.primary:hover { background: #e8f5f3; }
+
+    main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px 80px;
+    }
+
+    /* Executive Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: -34px;
+      position: relative;
+      z-index: 2;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+    .stat b {
+      display: block;
+      font-size: 1.38rem;
+      line-height: 1.15;
+      color: var(--navy-deep);
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    .stat span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      line-height: 1.38;
+    }
+
+    /* Methodology Strip */
+    .method-bar {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-card);
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+      font-size: 0.89rem;
+      color: #253b46;
+    }
+    .method-bar strong { color: var(--navy-deep); }
+    .method-pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .pillar {
+      background: var(--accent-soft);
+      color: #0b5652;
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Section Headings */
+    section { margin-top: 46px; }
+    .sec-head {
+      margin-bottom: 18px;
+    }
+    .sec-head h2 {
+      margin: 0 0 6px;
+      font-size: clamp(1.38rem, 2.4vw, 1.85rem);
+      color: var(--navy-deep);
+      letter-spacing: -0.02em;
+    }
+    .sec-head p {
+      margin: 0;
+      max-width: 72ch;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    /* #1 Spotlight */
+    .winner {
+      background: var(--surface);
+      border: 2px solid var(--amber);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: var(--shadow-lg);
+    }
+    .winner-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--navy-deep);
+      color: #ffd978;
+      font-size: 0.77rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .winner-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+    .winner h2 {
+      margin: 0 0 6px;
+      font-size: clamp(1.35rem, 2.5vw, 1.82rem);
+      color: var(--navy-deep);
+      letter-spacing: -0.02em;
+    }
+    .winner-sub {
+      margin: 0 0 12px;
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+    }
+    .winner-price {
+      font-size: 1.8rem;
+      font-weight: 850;
+      color: var(--accent);
+      letter-spacing: -0.03em;
+      margin: 0 0 14px;
+    }
+    .winner-price span {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      letter-spacing: 0;
+    }
+    .winner-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin: 14px 0;
+    }
+    .wkpi {
+      background: var(--surface-soft);
+      border: 1px solid #d5e6e6;
+      border-radius: var(--radius-ctrl);
+      padding: 9px 11px;
+    }
+    .wkpi small { display: block; font-size: 0.7rem; color: var(--ink-muted); }
+    .wkpi strong { font-size: 0.86rem; color: var(--navy-deep); }
+    .winner-photos {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .winner-photos img {
+      width: 100%;
+      height: 185px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      cursor: zoom-in;
+      background: #e5ecef;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .winner-photos img:hover { transform: scale(1.02); box-shadow: 0 8px 20px rgba(10,31,43,0.16); }
+    .photo-hint {
+      margin-top: 8px;
+      text-align: center;
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+    }
+
+    /* Filter & Sort Controls */
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .fbtn {
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font: inherit;
+      font-size: 0.81rem;
+      font-weight: 650;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .fbtn:hover { border-color: var(--accent); color: var(--accent); }
+    .fbtn.active {
+      background: var(--navy-deep);
+      border-color: var(--navy-deep);
+      color: #fff;
+    }
+    .fbtn:active { transform: scale(0.98); }
+    .sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      font-weight: 650;
+    }
+    .sort-wrap select {
+      height: 36px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-ctrl);
+      background: #fff;
+      color: var(--ink);
+      padding: 0 10px;
+      font: inherit;
+      font-size: 0.82rem;
+    }
+
+    /* Top 15 Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: 19px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+    .card.rank-1 {
+      border: 2px solid var(--amber);
+      background: linear-gradient(180deg, #fffdf7 0%, #ffffff 28%);
+    }
+    .card.considered {
+      outline: 3px solid var(--accent);
+      background: #f7fdfc;
+    }
+    .card.excluded {
+      opacity: 0.44;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .rank-badge {
+      background: var(--navy-deep);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    .card.rank-1 .rank-badge {
+      background: var(--amber);
+      color: #fff;
+    }
+    .role-badge {
+      background: var(--accent-soft);
+      color: #0b5652;
+      font-size: 0.74rem;
+      font-weight: 750;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 118px;
+      object-fit: cover;
+      border-radius: var(--radius-ctrl);
+      border: 1px solid #e1e9ed;
+      cursor: zoom-in;
+      background: #e9eff2;
+      transition: transform 0.15s ease;
+    }
+    .gallery img:hover { transform: scale(1.03); }
+    .card h3 {
+      margin: 2px 0 3px;
+      font-size: 1.1rem;
+      line-height: 1.28;
+      color: var(--navy-deep);
+    }
+    .card-sub {
+      margin: 0 0 10px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .price-main {
+      font-size: 1.42rem;
+      font-weight: 850;
+      color: var(--accent);
+      letter-spacing: -0.03em;
+    }
+    .price-meta {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 12px;
+    }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #eef3f5;
+      color: #27414e;
+    }
+    .tag.save { background: var(--amber-soft); color: #7a4f06; border: 1px solid var(--amber-line); }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 9px;
+      padding: 11px 0;
+      border-top: 1px solid #e8eff2;
+      border-bottom: 1px solid #e8eff2;
+      margin-bottom: 12px;
+    }
+    .facts small { display: block; font-size: 0.69rem; color: #61747f; }
+    .facts strong { font-size: 0.8rem; color: var(--ink); line-height: 1.25; display: block; }
+    .facts .warn { color: #9a5b08; }
+
+    .box-opinion {
+      background: var(--surface-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--radius-ctrl) var(--radius-ctrl) 0;
+      padding: 10px 12px;
+      font-size: 0.83rem;
+      color: #1f3640;
+      margin-bottom: 9px;
+    }
+    .box-opinion b { color: #094f4c; }
+    .box-caveat {
+      background: var(--amber-soft);
+      border-left: 3px solid var(--amber);
+      border-radius: 0 var(--radius-ctrl) var(--radius-ctrl) 0;
+      padding: 8px 11px;
+      font-size: 0.8rem;
+      color: #5b3e0a;
+      margin-bottom: 10px;
+    }
+    .box-dup {
+      background: #edf7ff;
+      border: 1px solid #c5e2fa;
+      border-radius: var(--radius-ctrl);
+      padding: 8px 11px;
+      font-size: 0.79rem;
+      color: #14436b;
+      margin-bottom: 11px;
+    }
+
+    .index-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f0f5f7;
+      border-radius: var(--radius-ctrl);
+      padding: 8px 11px;
+      font-size: 0.79rem;
+      margin-top: auto;
+      margin-bottom: 11px;
+    }
+    .index-bar b { color: var(--navy-deep); font-size: 0.86rem; }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: var(--radius-ctrl);
+      padding: 9px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.14s ease, transform 0.12s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      flex: 1 1 auto;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-sec {
+      background: #eef4f6;
+      color: var(--navy-deep);
+      border: 1px solid #cddbe0;
+      font-size: 0.78rem;
+      padding: 7px 10px;
+    }
+    .btn-sec:hover { background: #dfeaee; }
+
+    .dec-row {
+      display: flex;
+      gap: 7px;
+    }
+    .dec-row button {
+      flex: 1;
+      padding: 7px 8px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-ctrl);
+      background: #fff;
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .dec-row .btn-keep { color: var(--accent); }
+    .dec-row .btn-drop { color: var(--danger); }
+    .card.considered .btn-keep { background: var(--accent-soft); border-color: var(--accent); }
+    .card.excluded .btn-drop { background: var(--danger-soft); border-color: var(--danger); }
+
+    /* Honorable Mentions */
+    .hm-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 15px;
+    }
+    .hm-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: 17px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+    }
+    .hm-role {
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--amber);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .hm-card h3 { margin: 0 0 8px; font-size: 1rem; color: var(--navy-deep); }
+    .hm-card p { margin: 0 0 12px; font-size: 0.83rem; color: #304550; }
+
+    /* Panels & Tables */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 11px;
+      border-bottom: 1px solid #e4ecef;
+      vertical-align: top;
+    }
+    th {
+      background: #f0f5f7;
+      color: var(--navy-deep);
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    tr:hover td { background: #f9fcfc; }
+    .tbl-link {
+      color: var(--accent);
+      font-weight: 750;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .tbl-link:hover { text-decoration: underline; }
+
+    .status-pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    .st-bad { background: var(--danger-soft); color: var(--danger); border: 1px solid var(--danger-line); }
+    .st-warn { background: var(--amber-soft); color: #7c4d04; border: 1px solid var(--amber-line); }
+    .st-ok { background: var(--accent-soft); color: #095854; }
+
+    /* Traps Grid */
+    .traps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .trap-card {
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-line);
+      border-left: 4px solid var(--danger);
+      border-radius: var(--radius-card);
+      padding: 15px;
+      font-size: 0.83rem;
+      color: #4a1523;
+    }
+    .trap-card b { display: block; color: var(--danger); margin-bottom: 4px; font-size: 0.88rem; }
+    .trap-ref { display: block; font-size: 0.75rem; color: #7f1d1d; font-weight: 700; margin-bottom: 6px; }
+
+    /* Checklist */
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .check-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: 15px;
+      box-shadow: var(--shadow);
+      font-size: 0.84rem;
+    }
+    .check-item strong { display: block; color: var(--navy-deep); margin-bottom: 5px; font-size: 0.9rem; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 20, 28, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 9999;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: min(94vw, 1080px);
+      width: 100%;
+    }
+    .lightbox img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 10px;
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+      background: #111;
+    }
+    .lb-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(10, 31, 43, 0.78);
+      color: #fff;
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+    .lb-prev { left: 10px; }
+    .lb-next { right: 10px; }
+    .lb-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.3);
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+    .lb-cap {
+      margin-top: 12px;
+      color: #e6f2f5;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .empty-msg {
+      padding: 36px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      color: var(--ink-muted);
+    }
+
+    footer {
+      margin-top: 52px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 1024px) {
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .winner-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: 1fr; }
+      .hm-grid, .traps-grid, .check-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 30px 16px 50px; }
+      .stats { grid-template-columns: 1fr; margin-top: -26px; }
+      .winner { padding: 18px; }
+      .winner-kpis, .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .winner-photos img { height: 140px; }
+      .hm-grid, .traps-grid, .check-grid { grid-template-columns: 1fr; }
+      .gallery img { height: 95px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="eyebrow">Opinião Neon · Curadoria Independente · Praia Grande / SP</span>
+  <h1>Os 15 Apartamentos que Eu Priorizaria (de 1.159 Anúncios até R$ 420 mil)</h1>
+  <p class="lead">
+    Revisão completa e independente do relatório <strong>apartamentos_praia_grande_420mil.html</strong> com inspeção visual das fotos reais, cruzamento do IPTU da base bruta (11 fontes), caça a duplicatas mais baratas e filtro rigoroso contra anúncios vencidos, fração ideal e área útil inflada.
+  </p>
+  <nav class="nav-pills" aria-label="Navegação rápida">
+    <a class="nav-pill primary" href="#escolha-1">Escolha #1 Neon</a>
+    <a class="nav-pill" href="#ranking">Top 15 Prioridades</a>
+    <a class="nav-pill" href="#mencoes">Menções e Ex-#1</a>
+    <a class="nav-pill" href="#comparativo">Tabela Comparativa</a>
+    <a class="nav-pill" href="#revisao-top20">Raio-X do Top 20 Anterior</a>
+    <a class="nav-pill" href="#duplicatas">Economia em Duplicatas</a>
+    <a class="nav-pill" href="#armadilhas">Armadilhas</a>
+    <a class="nav-pill" href="apartamentos_praia_grande_420mil.html">Abrir Lista Bruta (1.159) ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section class="stats" aria-label="Resumo executivo" style="margin-top:-34px">
+    <div class="stat">
+      <b class="num">1.159 → Top 15</b>
+      <span>100% com elevador, 14 com suíte + 2 banheiros e fotos reais auditadas</span>
+    </div>
+    <div class="stat">
+      <b>#1 · Tupi 92 m²</b>
+      <span>Av. Pres. Sarmiento, 20 m da praia, 6º andar, piscina e porcelanato (R$ 420 mil)</span>
+    </div>
+    <div class="stat">
+      <b class="num">Até R$ 30 mil</b>
+      <span>de economia direta achando o anúncio mais barato do mesmo apartamento</span>
+    </div>
+    <div class="stat">
+      <b>5 falhas críticas</b>
+      <span>encontradas no Top 20 anterior (anúncio de 2022, 55 m² disfarçado e 7 sem elevador)</span>
+    </div>
+  </section>
+
+  <div class="method-bar">
+    <strong>Como a Neon priorizou esta lista (diferente do ranking automático anterior):</strong>
+    em vez de premiar prédios de 3 andares de escada ou anúncios antigos de 2022–2025 só porque o campo de andar vinha preenchido, priorizei imóveis com <strong>liquidez real de revenda, conforto diário, fotos aprovadas e transparência documental</strong>. O índice de 5 anos calcula <span class="num">(Preço + 60 × Condomínio) ÷ Área útil</span>.
+    <div class="method-pillars">
+      <span class="pillar">100% com elevador</span>
+      <span class="pillar">Foco em suíte + 2 banheiros</span>
+      <span class="pillar">Inspeção visual das fotos</span>
+      <span class="pillar">Publicação ativa em 2026</span>
+      <span class="pillar">Link sempre no menor preço</span>
+      <span class="pillar">Zero fração ideal / área falsa</span>
+    </div>
+  </div>
+
+  <!-- ================= ESCOLHA #1 SPOTLIGHT ================= -->
+  <section id="escolha-1">
+    <div id="winnerHost"></div>
+  </section>
+
+  <!-- ================= TOP 15 INTERATIVO ================= -->
+  <section id="ranking">
+    <div class="sec-head">
+      <h2>Top 15 Prioridades da Neon (ordem de visita recomendada)</h2>
+      <p>Filtre por bairro, piscina ou orçamento e marque suas próprias decisões (salvas localmente no seu navegador). Clique em qualquer foto para abrir em tela cheia.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filter-pills" id="filterPills" role="group" aria-label="Filtros rápidos"></div>
+      <div class="sort-wrap">
+        <label for="sortSelect">Ordenar:</label>
+        <select id="sortSelect">
+          <option value="rank">Ordem de Prioridade Neon</option>
+          <option value="idx5">Menor Custo 5 anos / m²</option>
+          <option value="price">Menor Preço</option>
+          <option value="area">Maior Área Útil</option>
+          <option value="condo">Menor Condomínio</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="cardsGrid" class="cards-grid"></div>
+    <div id="emptyCards" class="empty-msg" style="display:none">Nenhum imóvel deste filtro encontrado. Clique em "Todos (15)" para ver o ranking completo.</div>
+  </section>
+
+  <!-- ================= MENÇÕES HONROSAS & VEREDITO EX-#1 ================= -->
+  <section id="mencoes">
+    <div class="sec-head">
+      <h2>Menções Honrosas por Perfil + Veredito sobre o Antigo #1</h2>
+      <p>Duas excelentes opções para perfis específicos (orçamento enxuto e bairro Aviação) e a explicação transparente de por que o antigo #1 saiu do pódio.</p>
+    </div>
+    <div id="honorableGrid" class="hm-grid"></div>
+  </section>
+
+  <!-- ================= TABELA COMPARATIVA ================= -->
+  <section id="comparativo">
+    <div class="sec-head">
+      <h2>Matriz Comparativa do Top 15</h2>
+      <p>Visão consolidada lado a lado incluindo o IPTU resgatado dos dados brutos de cada portal.</p>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Bairro e Endereço</th>
+              <th>Preço</th>
+              <th>Área</th>
+              <th>R$/m²</th>
+              <th>Condomínio</th>
+              <th>IPTU</th>
+              <th>Índice 5 anos/m²</th>
+              <th>Planta</th>
+              <th>Andar</th>
+              <th>Anúncio</th>
+            </tr>
+          </thead>
+          <tbody id="compBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RAIO-X DO TOP 20 ANTERIOR ================= -->
+  <section id="revisao-top20">
+    <div class="sec-head">
+      <h2>Raio-X Crítico: Por que Eu Reformulei o Top 20 Anterior</h2>
+      <p>Auditoria direta das 20 escolhas publicadas em <code>apartamentos_praia_grande_420mil.html</code>. A revisão revelou anúncios de 2022, área útil abaixo do filtro e excesso de imóveis sem elevador nem suíte.</p>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Posição Anterior</th>
+              <th>Código</th>
+              <th>Preço</th>
+              <th>Decisão Neon</th>
+              <th>Motivo Técnico Encontrado na Auditoria</th>
+            </tr>
+          </thead>
+          <tbody id="auditBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MAPA DE DUPLICATAS ================= -->
+  <section id="duplicatas">
+    <div class="sec-head">
+      <h2>Mapa de Duplicatas: Onde o Mesmo Apartamento Está Mais Barato</h2>
+      <p>Vários imóveis aparecem simultaneamente em 2 a 6 portais/imobiliárias com diferenças de R$ 10 mil a R$ 40 mil. Use sempre o link de menor valor como ponto de partida na negociação.</p>
+    </div>
+    <div class="panel">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Imóvel Identificado</th>
+              <th>Melhor Oferta Encontrada</th>
+              <th>Anúncios Mais Caros / Repetidos</th>
+              <th>Economia Potencial</th>
+              <th>Link Melhor Preço</th>
+            </tr>
+          </thead>
+          <tbody id="dupBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ARMADILHAS ================= -->
+  <section id="armadilhas">
+    <div class="sec-head">
+      <h2>Armadilhas e Anúncios Descartados nos 1.159 Registros</h2>
+      <p>Exemplos reais que passaram pelos filtros automáticos da lista bruta e foram eliminados na revisão manual.</p>
+    </div>
+    <div id="trapsGrid" class="traps-grid"></div>
+  </section>
+
+  <!-- ================= CHECKLIST DE VISITA ================= -->
+  <section id="checklist">
+    <div class="sec-head">
+      <h2>Checklist Obrigatório Antes de Agendar Visita em Praia Grande</h2>
+      <p>6 perguntas rápidas para mandar no WhatsApp do corretor antes de sair de casa:</p>
+    </div>
+    <div class="check-grid">
+      <div class="check-item">
+        <strong>1. Matrícula Individual vs. Fração Ideal</strong>
+        Confirme por escrito que possui escritura definitiva com matrícula individualizada e aceita financiamento bancário/FGTS. Fuja de fração ideal.
+      </div>
+      <div class="check-item">
+        <strong>2. Total de Pavimentos vs. Andar da Unidade</strong>
+        Peça o número exato do andar e quantos pavimentos tem o prédio (ex.: 6º de 12), garantindo que não seja térreo nem último andar sob laje.
+      </div>
+      <div class="check-item">
+        <strong>3. Área Útil Real na Escritura / IPTU</strong>
+        Vários anúncios misturam área útil com área total (garagem). Peça foto do carnê de IPTU para confirmar os m² privativos reais.
+      </div>
+      <div class="check-item">
+        <strong>4. Tipo de Vaga (Demarcada vs. Coletiva)</strong>
+        Em prédios antigos na orla, confirme se a vaga coletiva é suficiente (1 por apto) e se cabe carro sedan/SUV sem manobra travada na alta temporada.
+      </div>
+      <div class="check-item">
+        <strong>5. Boleto Atual de Condomínio + Rateios Extras</strong>
+        Prédios litorâneos frequentemente têm rateios de fachada ou elevador escondidos fora da taxa ordinária. Peça o último boleto fechado.
+      </div>
+      <div class="check-item">
+        <strong>6. Posição Solar e Umidade / Maresia</strong>
+        Na visita, verifique esquadrias de alumínio, sinais de infiltração em tetos/banheiros, ventilação cruzada e distância real a pé até a praia (Zona 1).
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Curadoria independente (Opinião Neon) baseada na coleta de 05/12/2026 (1.159 imóveis consolidados de 11 fontes).</span>
+    <span>Valores e disponibilidade variam; confirme sempre matrícula, andar, condomínio e IPTU diretamente com o anunciante.</span>
+  </footer>
+</main>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeria de fotos">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Fechar galeria">×</button>
+  <div class="lb-stage">
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Foto anterior">‹</button>
+    <img id="lbImg" src="" alt="Foto ampliada do imóvel" referrerpolicy="no-referrer">
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Próxima foto">›</button>
+  </div>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script>
+const DATA = {"top15": [{"rank": 1, "uid": "vivareal:2925378409", "bairro": "Tupi", "badge": "Escolha #1 · Pé na Areia + Piscina", "headline": "Tupi · Av. Presidente Sarmiento, 38 (20 m da praia)", "subaddr": "20 metros da areia · 6º andar · 3 elevadores · Porcelanato + Piscina", "preco": 420000.0, "condominio": 674.0, "iptu": "R$ 323/mês", "area": 92, "area_raw": 92.0, "m2": 4565, "idx5": 5005, "suites_display": "1 suíte (2 banheiros no texto)", "vagas_display": "1 vaga", "andar_display": "6º andar", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-12-02", "piscina": true, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/8bf5aab0da3222f74cb264ea5126e251/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/7dab6e04aa7864d871f33b0fd9c49eb7/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3bc02051f0e583e83f3c011443cc11a6/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/9a5708502858ae623849b0dbcfee247e/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/f44aff6f61dfea0713a778e4d12a5bca/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/5cbf8d3872282086333f43e600ddd838/foto.webp?action=fit-in&dimension=800x600"], "tags": ["20 m da praia", "Vista mar real", "Porcelanato", "Piscina", "3 elevadores", "Publicado 02/12/2026"], "analysis": "Pacote quase impossível de bater até R$ 420 mil: 92 m² úteis a 20 metros da areia, 6º andar servido por 3 elevadores, acabamento modernizado em porcelanato marmorizado, cozinha americana com granito, 1 suíte, varanda com vista real para o mar e condomínio com piscina, espaço gourmet, churrasqueira e portaria. Ainda captura uma redução real de R$ 30 mil frente ao texto antigo do anúncio duplicado de outubro (que pedia R$ 450 mil).", "caveat": "Confirmar o total de pavimentos do prédio (para assegurar que o 6º andar não seja último; pelas fotos externas trata-se de torre alta), validar o condomínio exato (R$ 674 na ficha de dez/2026 vs R$ 789 na ficha de out/2026) e conferir se o 2º banheiro é completo.", "dup_note": "Anúncio de 02/12/2026 atualizado a R$ 420 mil e condomínio R$ 674; o mesmo imóvel aparece em vivareal:2915307668 (texto ainda citando R$ 450 mil) e chaves:49416478.", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2925378409/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2925378409/", "primary": false}, {"label": "Mesmo imóvel (mais fotos · Viva Real)", "url": "https://www.vivareal.com.br/imovel/2915307668/", "primary": false}, {"label": "Chaves na Mão", "url": "https://www.chavesnamao.com.br/imovel/apartamento-a-venda-2-quartos-com-garagem-sp-praia-grande-tupi-RS420000/id-49416478/", "primary": false}]}, {"rank": 2, "uid": "vivareal:2919260338", "bairro": "Guilhermina", "badge": "Melhor Custo/m² Vista Mar · Guilhermina", "headline": "Guilhermina · Rua México, 424 (200 m da praia)", "subaddr": "Zona 1 da Guilhermina · 6º andar confirmado no duplicado · 95 m² com suíte", "preco": 380000.0, "condominio": 745.0, "iptu": "R$ 360/mês", "area": 95, "area_raw": 95.0, "m2": 4000, "idx5": 4471, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "6º andar (confirmado via duplicata)", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-10-25", "piscina": false, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/f38c8e3c9fc91e0e31bb295bd92438f5/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/c3ec6ee2cccc8b1005a626892da5beb6/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/8836fc898b9d87d533f185845133d944/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/eee34792ebb3a66409fcff427e775cf3/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/171dab57b766bd7516965a52cdb20165/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/489664fd11415c2847b222cf871db5fe/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Economia R$ 20 mil", "95 m² reais", "Vista mar", "200 m da praia", "6º andar", "Suíte"], "analysis": "Excelente arbitragem na Guilhermina (Zona 1): são 95 a 96 m² reais com 1 suíte, 2 banheiros, sala ampla em 2 ambientes, sacada com vista aberta para o mar (confirmada nas fotos!) e prédio com elevador, salão de festas, jogos e churrasqueira. Por R$ 380 mil (R$ 4.000/m² e índice de 5 anos de R$ 4.471/m²), sobram R$ 40 mil dentro do teto para personalizar acabamentos.", "caveat": "A ficha mais barata informa honestamente 'precisa pequena reforma' (pelas fotos, sala e piso claro estão íntegros; avaliar cozinha, elétrica e banheiros na visita). Confirmar o total de andares do prédio além do 6º.", "dup_note": "Economia direta de R$ 20.000: é exatamente o mesmo apartamento anunciado por R$ 400 mil em vivareal:2906755640 (6º andar) e casa_paris:4852.", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2919260338/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2919260338/", "primary": false}, {"label": "Mesmo imóvel a R$ 400 mil (Viva Real)", "url": "https://www.vivareal.com.br/imovel/2906755640/", "primary": false}, {"label": "Casa Paris (R$ 400 mil)", "url": "https://www.casaparisimoveis.com.br/imovel/apartamento-a-venda-guilhermina-praia-grande-sp/4852/", "primary": false}]}, {"rank": 3, "uid": "vivareal:2917688645", "bairro": "Boqueirão", "badge": "Melhor Pronto para Morar · Boqueirão", "headline": "Boqueirão · Rua Bahia, 618 / Av. São Paulo (5º andar)", "subaddr": "Coração do Boqueirão · 500 m da praia · Mobiliado com planejados · 2 sacadas", "preco": 410000.0, "condominio": 804.0, "iptu": "R$ 324/mês", "area": 77, "area_raw": 82.0, "m2": 5325, "idx5": 5951, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga (confirmar se coletiva)", "andar_display": "5º andar (confirmado via Praialar)", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-10-15", "piscina": false, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/38ee3160a61e430e1eb46b7813655755/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/281682a3017ddbbcbeef5252d5712c8c/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/b71822be28419488e5c19aa24ffe055a/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/899ec149cf301770da430efcce02dba8/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3f88aef588d1c4d792b4395ae4ffe70b/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/4f116d21d85c145049227aae1a2dfddb/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Economia R$ 10 mil", "Pronto p/ morar", "Mobiliado + Planejados", "Vista livre", "5º andar", "Suíte"], "analysis": "Na inspeção visual das fotos, é um dos apartamentos mais bonitos, iluminados e prontos para entrar de toda a pesquisa: cozinha clara com planejados e cooktop, sala aconchegante com ar-condicionado e sacada ampla com vista completamente livre. Localização central no Boqueirão com comércio completo a pé. Atenção: usamos 77 m² (área útil real informada pela Praialar) na conta conservadora.", "caveat": "Condomínio mais salgado (R$ 804/mês, sem piscina). Confirmar se a vaga é demarcada ou coletiva (um dos anúncios duplicados cita coletiva) e quantos pavimentos o prédio possui acima do 5º andar.", "dup_note": "Economia direta de R$ 10.000: listado aqui a R$ 410 mil, enquanto praialar:1390, vivareal:2919966076, casa_paris:19453 e nova_casarao:AP34256-NOW9 pedem R$ 420 mil.", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2917688645/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2917688645/", "primary": false}, {"label": "Praialar (5º andar · R$ 420 mil)", "url": "https://www.praialarimoveis.com.br/imoveis/OCudda0-apartamento-boqueirao-2-quartos-sendo-1-suite-planejados-cod-1390", "primary": false}, {"label": "Viva Real (R$ 420 mil)", "url": "https://www.vivareal.com.br/imovel/2919966076/", "primary": false}]}, {"rank": 4, "uid": "vivareal:2911724827", "bairro": "Guilhermina", "badge": "Melhor Lazer + Andar Seguro · Guilhermina", "headline": "Guilhermina · Rua Cecy, 320 (Ed. Praia do Leme · 9º de 13)", "subaddr": "9º andar em torre de 13 pavimentos · 2 elevadores · Piscina + Quadra · Cond. R$ 540", "preco": 400000.0, "condominio": 540.0, "iptu": "R$ 338/mês", "area": 74, "area_raw": 74.0, "m2": 5405, "idx5": 5843, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga (coletiva suficiente)", "andar_display": "9º andar (prédio 13 andares)", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-09-13", "piscina": true, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/e516ecb0a15ed11a0103c9d48c7dacf7/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/fda6f551d4be976875f152749db3e3cd/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/098c8249c7b7c61d0bf0686eae4121a5/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/883bd4e96898d301e5d0141a46b48af1/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/9eeaa896fbab7bd2eea2f89d341bd8e4/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/b8070921c30c65367e6fe7d58ab6178c/foto.webp?action=fit-in&dimension=800x600"], "tags": ["9º de 13 (zero risco)", "Vista mar panorâmica", "Piscina + Quadra", "Cond. R$ 540", "Portaria 24h", "2 elevadores"], "analysis": "Combinação rara de andar alto com segurança total de não ser último pavimento (9º de 13 confirmado no anúncio irmão 2922466437), vista aberta para o mar comprovada nas fotos, condomínio super enxuto (R$ 527–540/mês) mesmo oferecendo piscina, quadra poliesportiva, salão de festas/jogos, portaria 24h e 2 elevadores. Interior vazio, limpo, claro e com cozinha moderna.", "caveat": "A metragem varia entre anúncios do mesmo edifício (70 m², 74 m² úteis e 88 m² totais); confirme a área privativa na matrícula. Confirmar também a versão a R$ 399 mil (vivareal:2920083562, condomínio R$ 527) e se a vaga é coletiva suficiente.", "dup_note": "Múltiplos anúncios no Ed. Praia do Leme: R$ 399 mil / Cond. R$ 527 em vivareal:2920083562 e vivareal:2922466437 (que confirma 13 andares).", "links": [{"label": "Chaves na Mão", "url": "https://www.chavesnamao.com.br/imovel/apartamento-a-venda-2-quartos-com-garagem-sp-praia-grande-guilhermina-88m2-RS400000/id-46684681/", "primary": true}, {"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2911724827/", "primary": false}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2911724827/", "primary": false}, {"label": "Versão R$ 399 mil (Viva Real)", "url": "https://www.vivareal.com.br/imovel/2920083562/", "primary": false}, {"label": "Versão 13 andares (Viva Real)", "url": "https://www.vivareal.com.br/imovel/2922466437/", "primary": false}]}, {"rank": 5, "uid": "vivareal:2913616527", "bairro": "Canto do Forte", "badge": "Melhor Canto do Forte c/ Piscina", "headline": "Canto do Forte · Avenida Paris, 618 (74 m², Suíte, Piscina)", "subaddr": "Bairro mais nobre de PG · Andar alto com vista panorâmica · Cozinha americana", "preco": 420000.0, "condominio": 767.0, "iptu": "R$ 315/mês", "area": 74, "area_raw": 74.0, "m2": 5676, "idx5": 6298, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "Andar alto nas fotos (confirmar nº)", "andar_confirmed": false, "elevador": "Confirmado com elevador", "data": "2026-09-22", "piscina": true, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/90abd7b348b9c0f0c70dcb9c1e8c4c7d/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3ded66f9055270ccd89df641fbc8e3ef/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/fbbe9ee40ffbdc0248c6b4d5940a76ec/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/7c8c4a6fbdf36940bc78bc5a4a13c8c9/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/fe04a6e57d2d82fffb98fed481eb82f0/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/dd85ac58b37ca74875be695fe79fb5f3/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Canto do Forte", "Piscina", "Vista aberta alta", "Cozinha americana", "Suíte", "Portaria remota"], "analysis": "No Canto do Forte (bairro mais líquido e valorizado de Praia Grande), conseguir 74 m², 1 suíte, 2 banheiros, varanda, elevador e PISCINA dentro do teto de R$ 420 mil é achado raro. Pelas fotos, está impecável, com cozinha americana integrada, boa entrada de luz e uma vista panorâmica altíssima voltada para o bairro e a serra.", "caveat": "O andar não vem numérico na ficha; pelas fotos é bem alto, então é obrigatório confirmar que não é o último pavimento. Avaliar a distância exata da praia na altura do nº 618 da Av. Paris (perto da Mallet e comércio).", "dup_note": null, "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2913616527/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2913616527/", "primary": false}]}, {"rank": 6, "uid": "vivareal:2907368020", "bairro": "Canto do Forte", "badge": "Melhor Canto do Forte (8º Andar)", "headline": "Canto do Forte · Rua Espírito Santo, 311 (8º andar, 75 m²)", "subaddr": "Rua residencial nobre do Forte · 2 elevadores · Portaria · Garagem subsolo", "preco": 410000.0, "condominio": 833.0, "iptu": "R$ 285/mês", "area": 75, "area_raw": 75.0, "m2": 5467, "idx5": 6133, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga (subsolo)", "andar_display": "8º andar", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-08-23", "piscina": false, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/ec573dbcd432b5697fe6611d2871ced2/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/2e2798782f45a4cdeb91ee7b18c9cfa4/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/efbe507ce64e16baf22dc015bc97e681/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/2926f1deb77201264f66c14e5d3c2dc4/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/4f9ddd6dbce69e60e89c5fdc4493af41/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/d481462eb33ebc65d486b318f693c412/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Canto do Forte", "8º andar", "2 elevadores", "Garagem subsolo", "Suíte", "Bem conservado"], "analysis": "Endereço excelente no Canto do Forte, em prédio bem estruturado com 2 elevadores, guarita/portaria, garagem em subsolo, salão de festas e jogos. Pelas fotos, o apartamento é claro, muito bem cuidado e com cozinha integrada charmosa, pronto para morar sem dor de cabeça e com IPTU razoável (R$ 285/mês).", "caveat": "Condomínio de R$ 833/mês sem piscina. Confirmar quantos andares o edifício tem acima do 8º andar.", "dup_note": "Também anunciado em casa_paris:6021 pelo mesmo valor de R$ 410 mil.", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2907368020/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2907368020/", "primary": false}, {"label": "Casa Paris", "url": "https://www.casaparisimoveis.com.br/imovel/apartamento-a-venda-canto-do-forte-praia-grande-sp/6021/", "primary": false}]}, {"rank": 7, "uid": "vivareal:2919164684", "bairro": "Tupi", "badge": "Melhor Reformado + Piscina · R$ 390 mil", "headline": "Tupi · Rua José da Silva Machado, 165 (10º andar · 180 m da praia)", "subaddr": "Todo em porcelanato claro · Vista mar aberta · Piscina · Cond. R$ 550", "preco": 390000.0, "condominio": 550.0, "iptu": "R$ 360/mês", "area": 75, "area_raw": 75.0, "m2": 5200, "idx5": 5640, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "10º andar", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-10-24", "piscina": true, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/bb87112eb1dc862b8a4bb5c0ebcf5205/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/a4462d529c40774f62c747e8960d229c/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/feca89c47330ed14f05ac9cb82a44eba/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/fac48ac2fbf42f177f443f07d92f3d22/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/ce91afced98ecd210690aefbdc6efb21/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/04310b5490d4dc6ef596d206caf62e07/foto.webp?action=fit-in&dimension=800x600"], "tags": ["R$ 30 mil mais barato", "Porcelanato novo", "10º andar vista mar", "Piscina", "180 m da praia", "Cond. R$ 550"], "analysis": "Um dos melhores estados de conservação de toda a base: piso em porcelanato claro brilhante, pintura impecável, 10º andar com vista aberta para o mar, piscina muito bem cuidada e apenas 180 m da praia na Vila Tupi. Sai por R$ 390 mil com condomínio baixo (R$ 550/mês), com excelente relação entre acabamento moderno e custo mensal.", "caveat": "Confirmar obrigatoriamente se o 10º andar NÃO é o último andar do edifício! Caso seja cobertura/último pavimento, há uma unidade no 9º andar do mesmo prédio (vivareal:2917733355, pedindo R$ 420 mil) para negociar usando este como referência.", "dup_note": "R$ 30.000 abaixo de outra unidade similar no mesmo condomínio (vivareal:2917733355, 9º andar, R$ 420 mil).", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2919164684/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2919164684/", "primary": false}, {"label": "Unidade 9º andar (R$ 420 mil)", "url": "https://www.vivareal.com.br/imovel/2917733355/", "primary": false}]}, {"rank": 8, "uid": "vivareal:2893205321", "bairro": "Guilhermina", "badge": "Achado 2 Vagas + 100 m do Mar · R$ 350 mil", "headline": "Guilhermina · Rua Bolívia (100 m do mar · 2 vagas · 82 m²)", "subaddr": "2º andar com elevador · 1 suíte · 2 vagas (1 demarcada + 1 livre) · R$ 350 mil", "preco": 350000.0, "condominio": 585.0, "iptu": "R$ 230/mês", "area": 82, "area_raw": 82.0, "m2": 4268, "idx5": 4696, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "2 vagas (1 demarcada + 1 livre)", "andar_display": "2º andar", "andar_confirmed": true, "elevador": "Menciona elevador", "data": "2026-06-16", "piscina": false, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/5c9e76999a45b5419d00c31baa4234eb/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3ecea4e2182308cd939cadde8ff95d8a/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/413fb38818f3ea8a4f4517e52d5eccc6/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/916f592350d9c3e1b68b87044a55dd30/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/cb58f3cfddc3251d41415f4142fb98fc/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/a7d54505d61ccaa4d376269c6a0e43fd/foto.webp?action=fit-in&dimension=800x600"], "tags": ["2 Vagas de garagem", "100 m do mar", "R$ 350 mil", "Cond. R$ 585", "IPTU R$ 230", "Suíte"], "analysis": "Oportunidade extraordinária que passou totalmente despercebida pelo Top 20 anterior: a apenas 100 metros da praia na Guilhermina (dá para ver a orla na foto da janela!), com 82 m², 1 suíte, elevador, condomínio de R$ 585, IPTU de R$ 230 e DUAS VAGAS DE GARAGEM (raríssimo nessa faixa de preço!). Por R$ 350 mil, sobram R$ 70 mil dentro do orçamento para reformar e valorizar muito o imóvel.", "caveat": "As fotos revelam acabamento antigo (banheiros e pisos originais); considere reservar R$ 35–50 mil para atualização cosmética. Confirmar que o elevador funciona no prédio, o total de andares (acima do 2º) e o registro das 2 vagas na escritura.", "dup_note": null, "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2893205321/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2893205321/", "primary": false}]}, {"rank": 9, "uid": "vivareal:2902784294", "bairro": "Guilhermina", "badge": "Vista Mar Frontal + 9º Andar · Guilhermina", "headline": "Guilhermina · Avenida Brasil, 265 (9º andar · 2 sacadas vista mar)", "subaddr": "Divisa nobre Guilhermina / Boqueirão · 75 m² · Suíte · Desocupado", "preco": 400000.0, "condominio": 730.0, "iptu": "R$ 330/mês", "area": 75, "area_raw": 75.0, "m2": 5333, "idx5": 5917, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "9º andar", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-08-02", "piscina": false, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/970d54fcef1c4010f3ed87684f3c9729/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/f692ebba55ba9f94a9cdbdf3276ed67a/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/79e255ffb6ea1dbbbc521360f7c559f7/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/e8b56995e4e76b2473eee15cefb3565f/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3cc356ded1c3ecc4410e015de0e4b393/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/a64fc25c4e159ab180d789efb3635b64/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Vista mar direta", "9º andar", "2 sacadas", "Divisa Boqueirão", "Desocupado", "Suíte"], "analysis": "A foto da sacada fala por si: vista limpa e direta para o mar no 9º andar, em um dos melhores trechos da Av. Brasil (nº 265, praticamente na fronteira Guilhermina/Boqueirão). São 75 m² bem distribuídos, 1 suíte, 2 banheiros, 2 sacadas e imóvel desocupado.", "caveat": "Confirmar se o 9º andar não é o último pavimento do edifício. A pintura interna (lilás claro) pede uma mão de tinta branca para modernizar.", "dup_note": null, "links": [{"label": "Chaves na Mão", "url": "https://www.chavesnamao.com.br/imovel/apartamento-a-venda-2-quartos-com-garagem-sp-praia-grande-guilhermina-85m2-RS400000/id-45286714/", "primary": true}, {"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2902784294/", "primary": false}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2902784294/", "primary": false}]}, {"rank": 10, "uid": "vivareal:2924717441", "bairro": "Guilhermina", "badge": "Guilhermina Pronto + 2 Sacadas · 80 m²", "headline": "Guilhermina · Rua Itararé, 446 (Ed. Kartier 2 · 80 m², Suíte)", "subaddr": "Zona 1 · Sala ampla c/ sacada + Suíte c/ sacada privativa · Cond. R$ 650", "preco": 398580.0, "condominio": 650.0, "iptu": "~R$ 208/mês (R$ 2.500/ano)", "area": 80, "area_raw": 80.0, "m2": 4982, "idx5": 5470, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga (coletiva suficiente)", "andar_display": "Não informado (confirmar!)", "andar_confirmed": false, "elevador": "Confirmado com elevador", "data": "2026-11-28", "piscina": false, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/bae187456b526e6c0c1afebf876789f0/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/c8cb78c81cf13d8174a7ba930f1b6812/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/e6f65ad589831e1b28a6438b92207aa7/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/1decc0021064e2a82b04a88a611d43af/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/2288ee78dba37d27509e4282b0c712da/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/92eaed01df9a27de2a17a95a643e6570/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Pronto p/ morar", "80 m²", "2 sacadas", "Cond. R$ 650", "Publicado 28/11/2026", "Suíte c/ planejados"], "analysis": "Outro destaque claro da inspeção visual: apartamento super limpo, amplo e pronto para morar na Zona 1 da Guilhermina, com teto rebaixado e iluminação embutida, espelho na sala de jantar, quarto com armários planejados até o teto e acesso a sacada privativa na suíte + sacada na sala. Condomínio equilibrado (R$ 650) com elevadores, salão de festas/jogos e portaria remota.", "caveat": "Andar não informado na ficha; obrigatório confirmar antes da visita que é andar intermediário (nem térreo, nem último). Vaga é coletiva suficiente. Queda de R$ 11,4 mil em relação ao anúncio antigo do mesmo imóvel (2786298014, R$ 410 mil).", "dup_note": "R$ 11.420 mais barato que o anúncio anterior de 2025 (vivareal:2786298014 a R$ 410 mil).", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2924717441/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2924717441/", "primary": false}]}, {"rank": 11, "uid": "vivareal:2902495103", "bairro": "Tupi", "badge": "Condomínio-Clube · 4º de 10 Seguro", "headline": "Tupi · Rua Caiapós, 1090 (4º de 10 andares · 82 m² · Piscina + Academia)", "subaddr": "Andar intermediário 100% confirmado · Vista mar da sacada · Lazer completo", "preco": 410000.0, "condominio": 645.0, "iptu": "R$ 450/mês", "area": 82, "area_raw": 82.0, "m2": 5000, "idx5": 5472, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "4º andar (prédio 10 andares)", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-07-31", "piscina": true, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/016e9fef0cb5a89ecb6d5ee466b21a64/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/9244693a5b3768f897d87af8d6f5b026/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/b9bd1dd2b5933ed1c4ae6a09ff67f772/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/640279772e53192531261d5403cda790/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/a08013156e87cfac0d6a87fec51708da/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/41d22c4d993f7f280f1753ca3e9e01dc/foto.webp?action=fit-in&dimension=800x600"], "tags": ["4º de 10 (garantido)", "Vista mar", "Piscina + Academia", "82 m²", "Cond. R$ 645", "Suíte"], "analysis": "Grande surpresa positiva da revisão visual: além de ser 4º andar em torre confirmada de 10 andares (zero risco de último andar!), as fotos da sacada mostram vista real para o mar! Entrega 82 m², 1 suíte, 2 banheiros, piscina, academia, salão de festas e jogos com condomínio competitivo de R$ 645/mês.", "caveat": "IPTU mais elevado (R$ 450/mês). Vale checar também o anúncio vivareal:2914420135 (R$ 370 mil, 2º andar, 80 m², cond. R$ 632) para verificar se é unidade mais barata no mesmo prédio.", "dup_note": "Também listado em casa_paris:18402 (R$ 410 mil).", "links": [{"label": "Chaves na Mão", "url": "https://www.chavesnamao.com.br/imovel/apartamento-a-venda-2-quartos-com-garagem-sp-praia-grande-tupi-114m2-RS410000/id-45240448/", "primary": true}, {"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2902495103/", "primary": false}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2902495103/", "primary": false}, {"label": "Casa Paris", "url": "https://www.casaparisimoveis.com.br/imovel/apartamento-a-venda-tupi-praia-grande-sp/18402/", "primary": false}]}, {"rank": 12, "uid": "vivareal:2919258844", "bairro": "Canto do Forte", "badge": "Canto do Forte · 80 m² Limpo e Vazio", "headline": "Canto do Forte · Av. Marechal Maurício José Cardoso, 747 (80 m²)", "subaddr": "80 m² com suíte e varanda em L · Pintura nova · Cond. R$ 678", "preco": 410000.0, "condominio": 678.0, "iptu": "R$ 409/mês", "area": 80, "area_raw": 80.0, "m2": 5125, "idx5": 5634, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "Intermediário nas fotos (confirmar nº)", "andar_confirmed": false, "elevador": "Confirmado com elevador", "data": "2026-10-25", "piscina": false, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/7d8b1f110c4ddd5aea65c66c0c68eeb0/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/9d3b93a19a8195d3bd75c0adc452bba5/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/b3c6c7b14d463c47bc365f0890de47e9/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3258e66ee5d0eef686650446498a0bfd/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/ae6c103982634a08081ac92517eb0e2c/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/c24e7edc66a80b5cb375d29d80b97fc6/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Canto do Forte", "80 m²", "Suíte", "Varanda em L", "Cond. R$ 678", "Pintura nova"], "analysis": "Ótima alternativa no Canto do Forte para quem prioriza mais espaço (80 m² + varanda em L) com condomínio mais controlado (R$ 678/mês) do que a média do bairro. Pelas fotos, está vazio, recém-pintado, com moldura em gesso e piso branco impecável, pronto para mobiliar do zero sem gastar com obra.", "caveat": "Confirmar andar exato e total de pavimentos (pela foto da sacada parece 3º ou 4º andar, intermediário), além do IPTU de R$ 409/mês e se o condomínio possui área de lazer.", "dup_note": null, "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2919258844/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2919258844/", "primary": false}]}, {"rank": 13, "uid": "vivareal:2925402416", "bairro": "Canto do Forte", "badge": "Maior Metragem/Preço no Forte · 97 m²", "headline": "Canto do Forte · Av. Marechal Hermes, 571 (97 m² · 6º andar · R$ 380 mil)", "subaddr": "Ed. Shambala (10 andares) · R$ 3.918/m² no Canto do Forte · IPTU R$ 155", "preco": 380000.0, "condominio": 720.0, "iptu": "R$ 155/mês", "area": 97, "area_raw": 97.0, "m2": 3918, "idx5": 4363, "suites_display": "Sem suíte · 2 banheiros (social + serviço)", "vagas_display": "1 vaga coletiva", "andar_display": "6º andar (prédio 10 andares)", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-12-02", "piscina": false, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/5840f22c97d4aa7214d1554854727a79/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/6c55e0a468e9829c9972c459efef681c/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/034c68872e0665c4f11346a6fddb269c/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/78ab1d57abf571261969a9d6029e37fc/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/ba8867d059a6ce0f94ef0832584255b1/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/bb57be500e0c1899a6432e468975ea8b/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Economia R$ 10–40 mil", "97 m² no Forte", "6º de 10", "IPTU R$ 155", "Publicado 02/12/2026"], "analysis": "É o mesmo edifício do antigo Top #3 (imigrantes:2717 a R$ 400 mil), mas auditando duplicatas encontramos a unidade do 6º andar anunciada em 02/12/2026 por R$ 380 mil (R$ 3.918/m² e índice de 5 anos de R$ 4.363/m², imbatível no Canto do Forte com elevador!). Peças amplas antigas, ventilação cruzada, cozinha enorme e IPTU de apenas R$ 155/mês.", "caveat": "Único do Top 15 sem suíte (possui 1 banheiro social + 1 banheiro de serviço), prédio sem lazer/portaria, vaga coletiva e condomínio informado entre R$ 560 e R$ 750 dependendo da imobiliária; confirme o boleto atual do condomínio!", "dup_note": "Mesmo imóvel de vivareal:2895368612 (R$ 390 mil, título antigo R$ 420 mil), casa_paris:11906 (R$ 390 mil) e nova_casarao:AP30931-NOW9 (R$ 380 mil). Mesmo prédio do antigo #3 (imigrantes:2717, R$ 400 mil).", "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2925402416/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2925402416/", "primary": false}, {"label": "Nova Casarão (R$ 380 mil)", "url": "https://www.novacasarao.com.br/imovel/apartamento-praia-grande-2-quartos-97-m/AP30931-NOW9", "primary": false}, {"label": "Mesmo imóvel a R$ 390 mil (Viva Real)", "url": "https://www.vivareal.com.br/imovel/2895368612/", "primary": false}, {"label": "Ex-Top #3 (4º andar · Imigrantes R$ 400 mil)", "url": "https://imigrantesimoveis.com.br/imovel/apartamento-a-venda-2-quartos-canto-do-forte-praia-grande-sp-97m2-id-2717", "primary": false}]}, {"rank": 14, "uid": "vivareal:2902284693", "bairro": "Tupi", "badge": "Gigante 97 m² com Suíte · Tupi", "headline": "Tupi · Rua Dr. Ernesto Vergara, 63 (97 m² · 6º andar · Suíte)", "subaddr": "De frente · Pequena vista mar · IPTU R$ 157/mês · R$ 4.021/m²", "preco": 390000.0, "condominio": 664.0, "iptu": "R$ 157/mês", "area": 97, "area_raw": 97.0, "m2": 4021, "idx5": 4431, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga", "andar_display": "6º andar", "andar_confirmed": true, "elevador": "Confirmado com elevador", "data": "2026-07-30", "piscina": false, "vista_mar": true, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/e6a943005d94650ab7eb961c02da5240/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/695f56d621c8370143f3869aaff98fa2/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/d197ecd365559d352cd22c922e51542c/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/4da2185fe6a30db5aec13025fdf1203a/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/a6cd2044983d64d8c8a3283ed8d427c5/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/3d1941009772a568697b675bfe335818/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Economia até R$ 24,9 mil", "97 m²", "6º andar", "Suíte", "IPTU R$ 157", "Frente rua"], "analysis": "Para quem busca apartamento de família enorme (97 m² úteis!) com suíte, 2 banheiros, 6º andar, elevador e sacada com pequena vista mar sem estourar o orçamento: R$ 390 mil, condomínio de R$ 664 e IPTU minúsculo de R$ 157/mês (índice 5 anos R$ 4.431/m²). Fotos mostram ambientes amplos, bem iluminados e conservados.", "caveat": "Confirmar total de andares do prédio e itens de lazer do condomínio.", "dup_note": "Economia de R$ 5 mil a R$ 24,9 mil frente às duplicatas vivareal:2909668338 (R$ 395 mil) e chaves:47648157 (R$ 414.900).", "links": [{"label": "Chaves na Mão", "url": "https://www.chavesnamao.com.br/imovel/apartamento-a-venda-2-quartos-com-garagem-sp-praia-grande-tupi-114m2-RS390000/id-45189112/", "primary": true}, {"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2902284693/", "primary": false}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2902284693/", "primary": false}, {"label": "Casa Paris (R$ 390 mil)", "url": "https://www.casaparisimoveis.com.br/imovel/apartamento-a-venda-tupi-praia-grande-sp/18445/", "primary": false}]}, {"rank": 15, "uid": "vivareal:2925445086", "bairro": "Boqueirão", "badge": "Boqueirão · 86 m² + Vaga Definitiva", "headline": "Boqueirão · Rua Campinas, 458 (86 m² · Suíte · Vaga Definitiva)", "subaddr": "Ed. Vila de Arouca · 450 m do mar · Cond. R$ 565 · Publicado 02/12/2026", "preco": 379110.0, "condominio": 565.0, "iptu": "~R$ 350/mês (R$ 4.200/ano)", "area": 86, "area_raw": 86.0, "m2": 4408, "idx5": 4802, "suites_display": "1 suíte · 2 banheiros", "vagas_display": "1 vaga DEFINITIVA", "andar_display": "Não informado (confirmar!)", "andar_confirmed": false, "elevador": "Confirmado com elevador", "data": "2026-12-02", "piscina": false, "vista_mar": false, "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/62b45f30be5760fa2069764aa97630ca/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/9f2f0a9ec5dd3a4b41b2dd94d19b28a4/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/37de8edbd918794daef3867fb746ddb9/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/4a2a3d7ea2699752ed4479e4f2bb74c6/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/4708341a4bb8d1f363047a92b9d91b9b/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/7b20546a1cc582d074476b993314e79a/foto.webp?action=fit-in&dimension=800x600"], "tags": ["Vaga definitiva", "86 m² Boqueirão", "Cond. R$ 565", "Suíte", "Publicado 02/12/2026", "450 m do mar"], "analysis": "Fechando o Top 15 com um ótimo custo-benefício abaixo de R$ 380 mil no Boqueirão: 86 m², 1 suíte, 2 banheiros, varanda, elevador, condomínio baixo (R$ 565/mês) e um diferencial super valorizado no litoral: vaga de garagem definitiva! Localização prática a 450 m da praia e próxima de todo o comércio central.", "caveat": "Andar não informado (obrigatório confirmar que não é térreo nem último!). Fotos mostram decoração mais clássica e grade na sacada (o que sugere andar mais baixo, conferir!). Texto cita R$ 380 mil (R$ 379.110 no portal).", "dup_note": null, "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2925445086/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2925445086/", "primary": false}]}], "honorable": [{"uid": "vivareal:2906515659", "role": "Melhor Orçamento Enxuto c/ Vista Mar (R$ 340 mil)", "headline": "Tupi · Rua Xavantes · 78 m² · 9º andar · Suíte", "bairro": "Tupi", "preco": 340000.0, "condominio": 577.0, "iptu": "R$ 220/mês", "area": 78.0, "idx5": 4803, "andar": "9º andar", "elevador": "Confirmado com elevador", "why": "Se a meta for ficar bem abaixo de R$ 350 mil sem abrir mão de elevador, suíte, 2 banheiros e proximidade da praia (100 m), este 9º andar com 2 varandas vista mar, planejados, condomínio R$ 577 e IPTU R$ 220 é a melhor compra econômica da lista. Confirmar apenas que o 9º andar não é o último pavimento.", "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/7edcf46120ef89ad12b2ed17237aa3c0/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/2e4f0b985836f18f97d6d8bd8cfb0595/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/a8bc2b943198e6adb3b6cbd33ae5e753/foto.webp?action=fit-in&dimension=800x600"], "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2906515659/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2906515659/", "primary": false}]}, {"uid": "vivareal:2904155702", "role": "Melhor na Aviação c/ 2 Elevadores e Portaria 24h", "headline": "Aviação · Av. Gen. Marcondes Salgado, 351 · 86 m² · 2º andar", "bairro": "Aviação", "preco": 379000.0, "condominio": 759.0, "iptu": "R$ 405/mês", "area": 86.0, "idx5": 4937, "andar": "2º andar", "elevador": "Confirmado com elevador", "why": "Entre os imóveis da Aviação sem risco de fração ideal, este 2º andar de 86 m² com suíte, 2 banheiros, sacada frente rua, 2 elevadores, portaria 24h e lazer (festas/jogos/kids) por R$ 379 mil se destacou pelas fotos limpas e amplas. Condomínio R$ 759 e IPTU R$ 405.", "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/863cee720f0a3e90245f34e8a2b327f4/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/bcd874570b9d5688f73936dc44cf6c8a/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/d8dcd87c1f033d7bf00b4cff1a3271c4/foto.webp?action=fit-in&dimension=800x600"], "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2904155702/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2904155702/", "primary": false}]}, {"uid": "vivareal:2914241348", "role": "Veredito Neon sobre o Antigo #1 (94 m² · R$ 350 mil)", "headline": "Guilhermina · Rua Iporanga, 521 · 1º de 3 andares · 1 banheiro", "bairro": "Guilhermina", "preco": 350000.0, "condominio": 521.0, "iptu": "R$ 274/mês", "area": 94.0, "idx5": 4056, "andar": "1º andar (de 3)", "elevador": "Confirmado com elevador", "why": "Não é um imóvel ruim (94 m², mobiliado, elevador e condomínio de R$ 521, e há duplicata a R$ 349.290 em vivareal:2919425194), mas na opinião da Neon NÃO merece o 1º lugar: tem apenas 1 banheiro (sem suíte), não tem sacada, fica no 1º andar de prédio de 3 pavimentos e circula em 9 anúncios repetidos (um desde jun/2023). Por valor igual ou +R$ 30 mil, o #8 (2 vagas, suíte, 100m mar) e o #2 (95 m², 6º andar, suíte, vista mar) entregam muito mais.", "photos": ["https://resizedimgs.vivareal.com/img/vr-listing/6bae5547ce5ab9a63e29ce617ee074a2/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/b5c034f5c5be0678b5f8330fff6949db/foto.webp?action=fit-in&dimension=800x600", "https://resizedimgs.vivareal.com/img/vr-listing/dfd047c26079f1970698a4e9a61726ca/foto.webp?action=fit-in&dimension=800x600"], "links": [{"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2914241348/", "primary": true}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2914241348/", "primary": false}, {"label": "Viva Real", "url": "https://www.vivareal.com.br/imovel/2905604444/", "primary": false}, {"label": "Zap Imóveis", "url": "https://www.zapimoveis.com.br/imovel/2905604444/", "primary": false}]}], "oldAudit": [["#01 · Guilhermina 94 m²", "vivareal:2914241348", "R$ 350.000", "Rebaixado p/ Menção Honrosa", "Sem suíte (só 1 banheiro), sem sacada, 1º andar de prédio de 3 andares e 9 anúncios duplicados (desde 2023). Há opções com suíte, vista mar e 2 vagas na mesma faixa."], ["#02 · Boqueirão 100 m²", "vivareal:2583230211", "R$ 350.000", "Descartado (Anúncio Zumbi)", "Publicado em 03/10/2022 (mais de 4 anos parado!), sem suíte (só 1 banheiro). Altíssimo risco de indisponibilidade ou preço defasado."], ["#03 · Canto do Forte 97 m²", "imigrantes:2717", "R$ 400.000", "Substituído por versão R$ 20 mil menor (#13)", "Mesmo prédio (Av. Marechal Hermes, 571). Encontramos unidade no 6º andar por R$ 380 mil em 02/12/2026 (vivareal:2925402416), economizando R$ 20 mil."], ["#04, #06, #07, #08, #11, #17, #18", "7 imóveis de 3 andares", "R$ 310k–395k", "Despriorizados (Sem Elevador)", "7 dos 20 escolhidos eram prédios baixos de 3 pavimentos sem elevador (ou sem menção em prédio de 3 andares). Liquidez de revenda e conforto muito inferiores."], ["#10 · Guilhermina 88 m² · #15 · Aviação 78 m²", "vivareal:2834899216 / 2799863935", "R$ 420k / R$ 365k", "Descartados (Antigos de 2025)", "Publicados em set/2025 e abr/2025. Além disso, o #15 tem versão de dez/2026 revelando rateio extra de R$ 109,83 no condomínio."], ["#16 · Guilhermina '81 m²'", "vivareal:2902577898", "R$ 370.000", "ERRO GRAVE: Área útil real = 55 m²!", "A ficha estruturada marca 81 m² (área total), mas a própria descrição revela 'Área útil: 55m²', abaixo do filtro mínimo de 70 m²!"]], "duplicates": [{"imovel": "Tupi · Av. Pres. Sarmiento, 38 (92–93 m², 6º andar, 20m mar) · Nosso #1", "melhor_uid": "vivareal:2925378409", "melhor_preco": "R$ 420.000 (Cond. R$ 674 · dez/2026)", "outros": "vivareal:2915307668 (texto ainda cita R$ 450.000 e Cond. R$ 789)", "economia": "Até R$ 30.000 + R$ 115/mês no cond.", "melhor_url": "https://www.vivareal.com.br/imovel/2925378409/"}, {"imovel": "Tupi · Rua José da Silva Machado, 165 (75 m², piscina, reformado) · Nosso #7", "melhor_uid": "vivareal:2919164684", "melhor_preco": "R$ 390.000 (10º andar · Cond. R$ 550)", "outros": "vivareal:2917733355 (9º andar mesmo prédio · R$ 420.000)", "economia": "R$ 30.000", "melhor_url": "https://www.vivareal.com.br/imovel/2919164684/"}, {"imovel": "Tupi · Rua Dr. Ernesto Vergara, 63 (97 m², 6º andar, suíte) · Nosso #14", "melhor_uid": "vivareal:2902284693", "melhor_preco": "R$ 390.000 (Viva Real / Casa Paris)", "outros": "vivareal:2909668338 (R$ 395 mil) e chaves:47648157 (R$ 414.900)", "economia": "Até R$ 24.900", "melhor_url": "https://www.chavesnamao.com.br/imovel/apartamento-a-venda-2-quartos-com-garagem-sp-praia-grande-tupi-114m2-RS390000/id-45189112/"}, {"imovel": "Guilhermina · Rua México, 424 (95–96 m², 6º andar, suíte, vista mar) · Nosso #2", "melhor_uid": "vivareal:2919260338", "melhor_preco": "R$ 380.000 (Viva Real · out/2026)", "outros": "vivareal:2906755640 e casa_paris:4852 (R$ 400.000)", "economia": "R$ 20.000", "melhor_url": "https://www.vivareal.com.br/imovel/2919260338/"}, {"imovel": "Canto do Forte · Av. Marechal Hermes, 571 (97 m², 6º andar) · Nosso #13", "melhor_uid": "vivareal:2925402416", "melhor_preco": "R$ 380.000 (Viva Real dez/2026 · Nova Casarão)", "outros": "vivareal:2895368612 (R$ 390k, título R$ 420k), casa_paris:11906 (R$ 390k), imigrantes:2717 (R$ 400k)", "economia": "R$ 10.000 a R$ 40.000", "melhor_url": "https://www.vivareal.com.br/imovel/2925402416/"}, {"imovel": "Boqueirão · Rua Bahia, 618 / Av. São Paulo (77–82 m², 5º andar, suíte) · Nosso #3", "melhor_uid": "vivareal:2917688645", "melhor_preco": "R$ 410.000 (Viva Real · out/2026)", "outros": "praialar:1390, vivareal:2919966076, casa_paris:19453, nova_casarao:AP34256-NOW9 (todos R$ 420.000)", "economia": "R$ 10.000", "melhor_url": "https://www.vivareal.com.br/imovel/2917688645/"}, {"imovel": "Guilhermina · Rua Itararé, 446 (Ed. Kartier 2 · 80 m², suíte) · Nosso #10", "melhor_uid": "vivareal:2924717441", "melhor_preco": "R$ 398.580 (Viva Real · nov/2026)", "outros": "vivareal:2786298014 (R$ 410.000 · mar/2025)", "economia": "R$ 11.420", "melhor_url": "https://www.vivareal.com.br/imovel/2924717441/"}], "traps": [{"title": "Fração Ideal (Não aceita financiamento!)", "ref": "vivareal:2914005234 (Av. Pres. Castelo Branco, 4560 · Aviação · R$ 420 mil)", "detail": "Parece excelente na ficha (3º de 13, piscina, vista mar, porteira fechada), mas a descrição entrega 'IMÓVEL DE FRAÇÃO IDEAL'. Risco jurídico elevado e impede financiamento bancário tradicional."}, {"title": "Área Útil Abaixo de 70 m² Disfarçada de Área Total", "ref": "vivareal:2902577898 (ex-Top #16: 55 m²!), vivareal:2919882058 (65 m²), chaves:48536450 (65 m²)", "detail": "Vários corretores cadastram a área total com garagem (76–101 m²) no campo principal, mas o texto entrega área útil real de 55 m² a 65 m². Um deles acabou entrando no Top 20 anterior (#16)."}, {"title": "Último Andar que Driblou o Filtro por Erro de Digitação", "ref": "vivareal:2886455383 (Boqueirão · Av. Paris · 71 m² · R$ 390 mil)", "detail": "O texto informa literalmente 'situado no sexto andr (último)'. Por causa da palavra 'andr' escrita errada, o filtro automático não excluiu o último pavimento."}, {"title": "Isca de Entrada, Repasse e Cobertura na Base Bruta", "ref": "vivareal:2921757052 (Entrada R$ 113.633), chaves:39596083 (Repasse), chaves:33990821 (Cobertura)", "detail": "Os imóveis 'mais baratos' da lista completa são pegadinhas: valor de entrada de lançamento, repasse de financiamento ou cobertura cadastrada como apartamento."}, {"title": "273 Anúncios Zumbis Anteriores a 2026 (2018 a 2025)", "ref": "Inclui o antigo Top #2 (vivareal:2583230211 de out/2022) e ex-#10 / ex-#15 (2025)", "detail": "Quase 1/4 da base (273 de 1.159 anúncios) foi publicado entre 2018 e 2025. Muitos já foram vendidos ou tiveram preço reajustado e só servem para atrair contato."}, {"title": "Condomínios Fictícios (R$ 0,01 a R$ 5) e Rateios Escondidos", "ref": "agencia_da_praia:AP19808-KEIM (R$ 0,01), chaves:21972605 (607 m² / R$ 5), vivareal:2925462174 (+R$ 110 rateio)", "detail": "Fichas com condomínio simbólico distorcem ordenações por menor taxa. Já em Rua Eponina 143 (Aviação), o texto revela taxa extra de R$ 109,83 somada aos R$ 528,55."}]};
+const STORAGE_KEY = 'neon_pg_decisions_v1';
+let decisions = {};
+try { decisions = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch { decisions = {}; }
+
+let activeFilter = 'all';
+let activeSort = 'rank';
+let lbPhotos = [];
+let lbIndex = 0;
+let lbTitle = '';
+
+const money = n => new Intl.NumberFormat('pt-BR', {
+  style: 'currency',
+  currency: 'BRL',
+  maximumFractionDigits: 0
+}).format(n || 0);
+
+function saveDecisions() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(decisions)); } catch {}
+}
+
+function setDecision(uid, val) {
+  if (decisions[uid] === val) delete decisions[uid];
+  else decisions[uid] = val;
+  saveDecisions();
+  renderFilters();
+  renderCards();
+}
+
+function openLightbox(photos, idx, title) {
+  lbPhotos = photos;
+  lbIndex = idx;
+  lbTitle = title;
+  updateLightbox();
+  document.getElementById('lightbox').classList.add('open');
+}
+
+function updateLightbox() {
+  document.getElementById('lbImg').src = lbPhotos[lbIndex];
+  document.getElementById('lbCap').textContent = `${lbTitle} · Foto ${lbIndex + 1} de ${lbPhotos.length}`;
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+}
+
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lightbox').addEventListener('click', e => {
+  if (e.target.id === 'lightbox') closeLightbox();
+});
+document.getElementById('lbPrev').addEventListener('click', () => {
+  if (!lbPhotos.length) return;
+  lbIndex = (lbIndex - 1 + lbPhotos.length) % lbPhotos.length;
+  updateLightbox();
+});
+document.getElementById('lbNext').addEventListener('click', () => {
+  if (!lbPhotos.length) return;
+  lbIndex = (lbIndex + 1) % lbPhotos.length;
+  updateLightbox();
+});
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('lightbox').classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') document.getElementById('lbPrev').click();
+  if (e.key === 'ArrowRight') document.getElementById('lbNext').click();
+});
+
+function makeImg(src, alt, photos, idx, title) {
+  const img = document.createElement('img');
+  img.referrerPolicy = 'no-referrer';
+  img.src = src;
+  img.alt = alt;
+  img.loading = 'lazy';
+  img.addEventListener('click', () => openLightbox(photos, idx, title));
+  img.onerror = () => { img.style.display = 'none'; };
+  return img;
+}
+
+function renderWinner() {
+  const w = DATA.top15[0];
+  const host = document.getElementById('winnerHost');
+  const box = document.createElement('article');
+  box.className = 'winner';
+  box.innerHTML = `
+    <span class="winner-ribbon">★ Se Eu Pudesse Priorizar Apenas 1 de 1.159 Imóveis</span>
+    <div class="winner-grid">
+      <div>
+        <h2>#1 Absoluto: ${w.headline}</h2>
+        <p class="winner-sub">${w.subaddr}</p>
+        <p class="winner-price num">${money(w.preco)} <span>· ${w.area} m² úteis (${money(w.m2)}/m²) · Cond. ${money(w.condominio)}/mês</span></p>
+        <div class="winner-kpis">
+          <div class="wkpi"><small>Índice 5 anos / m²</small><strong class="num">${money(w.idx5)}/m²</strong></div>
+          <div class="wkpi"><small>IPTU (base bruta)</small><strong class="num">${w.iptu}</strong></div>
+          <div class="wkpi"><small>Andar e Elevadores</small><strong>6º andar · 3 elevadores</strong></div>
+        </div>
+        <div class="box-opinion"><b>Por que é o #1 da Neon:</b> ${w.analysis}</div>
+        <div class="box-caveat"><b>Confirmar antes de fechar:</b> ${w.caveat}</div>
+        <div class="box-dup"><b>Radar de preço:</b> ${w.dup_note}</div>
+        <div class="cta-row" id="winnerLinks"></div>
+      </div>
+      <div>
+        <div class="winner-photos" id="winnerPhotos"></div>
+        <p class="photo-hint">Clique em qualquer foto para ampliar e navegar pela galeria (${w.photos.length} fotos)</p>
+      </div>
+    </div>
+  `;
+  host.replaceChildren(box);
+
+  const pHost = box.querySelector('#winnerPhotos');
+  w.photos.slice(0, 4).forEach((src, idx) => {
+    pHost.appendChild(makeImg(src, `Foto ${idx + 1} de ${w.headline}`, w.photos, idx, `#1 ${w.headline}`));
+  });
+  const lHost = box.querySelector('#winnerLinks');
+  w.links.forEach((lk, i) => {
+    const a = document.createElement('a');
+    a.href = lk.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.className = i === 0 ? 'btn btn-primary' : 'btn btn-sec';
+    a.textContent = i === 0 ? `Abrir no ${lk.label} ↗` : `${lk.label} ↗`;
+    lHost.appendChild(a);
+  });
+}
+
+function renderFilters() {
+  const keptCount = DATA.top15.filter(x => decisions[x.uid] === 'keep').length;
+  const defs = [
+    ['all', `Todos (${DATA.top15.length})`],
+    ['Canto do Forte', `Canto do Forte (${DATA.top15.filter(x => x.bairro === 'Canto do Forte').length})`],
+    ['Boqueirão', `Boqueirão (${DATA.top15.filter(x => x.bairro === 'Boqueirão').length})`],
+    ['Guilhermina', `Guilhermina (${DATA.top15.filter(x => x.bairro === 'Guilhermina').length})`],
+    ['Tupi', `Tupi (${DATA.top15.filter(x => x.bairro === 'Tupi').length})`],
+    ['piscina', `Com Piscina (${DATA.top15.filter(x => x.piscina).length})`],
+    ['vista', `Vista Mar (${DATA.top15.filter(x => x.vista_mar).length})`],
+    ['under395', `Até R$ 395 mil (${DATA.top15.filter(x => x.preco <= 395000).length})`],
+    ['andar', `Andar Confirmado (${DATA.top15.filter(x => x.andar_confirmed).length})`],
+    ['keep', `Meus Priorizados (${keptCount})`],
+  ];
+  const host = document.getElementById('filterPills');
+  host.replaceChildren(...defs.map(([key, label]) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'fbtn' + (activeFilter === key ? ' active' : '');
+    btn.textContent = label;
+    btn.addEventListener('click', () => {
+      activeFilter = key;
+      renderFilters();
+      renderCards();
+    });
+    return btn;
+  }));
+}
+
+function renderCards() {
+  let items = DATA.top15.filter(item => {
+    if (activeFilter === 'all') return true;
+    if (activeFilter === 'piscina') return item.piscina;
+    if (activeFilter === 'vista') return item.vista_mar;
+    if (activeFilter === 'under395') return item.preco <= 395000;
+    if (activeFilter === 'andar') return item.andar_confirmed;
+    if (activeFilter === 'keep') return decisions[item.uid] === 'keep';
+    return item.bairro === activeFilter;
+  });
+
+  items = [...items].sort((a, b) => {
+    if (activeSort === 'idx5') return a.idx5 - b.idx5;
+    if (activeSort === 'price') return a.preco - b.preco;
+    if (activeSort === 'area') return b.area - a.area;
+    if (activeSort === 'condo') return a.condominio - b.condominio;
+    return a.rank - b.rank;
+  });
+
+  const grid = document.getElementById('cardsGrid');
+  const empty = document.getElementById('emptyCards');
+  if (!items.length) {
+    grid.replaceChildren();
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+
+  grid.replaceChildren(...items.map(item => {
+    const dec = decisions[item.uid];
+    const art = document.createElement('article');
+    art.className = 'card' + (item.rank === 1 ? ' rank-1' : '') + (dec === 'keep' ? ' considered' : '') + (dec === 'drop' ? ' excluded' : '');
+
+    const top = document.createElement('div');
+    top.className = 'card-top';
+    top.innerHTML = `<span class="rank-badge">#${String(item.rank).padStart(2, '0')}</span><span class="role-badge">${item.badge}</span>`;
+    art.appendChild(top);
+
+    const gal = document.createElement('div');
+    gal.className = 'gallery';
+    item.photos.slice(0, 3).forEach((src, idx) => {
+      gal.appendChild(makeImg(src, `Foto ${idx + 1} de ${item.headline}`, item.photos, idx, `#${item.rank} ${item.headline}`));
+    });
+    art.appendChild(gal);
+
+    const h3 = document.createElement('h3');
+    h3.textContent = item.headline;
+    art.appendChild(h3);
+
+    const sub = document.createElement('p');
+    sub.className = 'card-sub';
+    sub.textContent = item.subaddr;
+    art.appendChild(sub);
+
+    const pr = document.createElement('div');
+    pr.className = 'price-row num';
+    pr.innerHTML = `<span class="price-main">${money(item.preco)}</span><span class="price-meta">· ${item.area} m² (${money(item.m2)}/m²)</span>`;
+    art.appendChild(pr);
+
+    const tags = document.createElement('div');
+    tags.className = 'tags';
+    item.tags.forEach(t => {
+      const s = document.createElement('span');
+      s.className = 'tag' + (t.toLowerCase().includes('economia') || t.toLowerCase().includes('mais barato') ? ' save' : '');
+      s.textContent = t;
+      tags.appendChild(s);
+    });
+    art.appendChild(tags);
+
+    const facts = document.createElement('div');
+    facts.className = 'facts num';
+    facts.innerHTML = `
+      <div><small>Condomínio</small><strong>${money(item.condominio)}/mês</strong></div>
+      <div><small>IPTU</small><strong>${item.iptu}</strong></div>
+      <div><small>Planta</small><strong>${item.suites_display}</strong></div>
+      <div><small>Andar</small><strong class="${item.andar_confirmed ? '' : 'warn'}">${item.andar_display}</strong></div>
+      <div><small>Garagem</small><strong>${item.vagas_display}</strong></div>
+      <div><small>Anúncio</small><strong>${item.data || 'Imob. local'} · Elevador</strong></div>
+    `;
+    art.appendChild(facts);
+
+    const op = document.createElement('div');
+    op.className = 'box-opinion';
+    op.innerHTML = `<b>Opinião Neon:</b> ${item.analysis}`;
+    art.appendChild(op);
+
+    const cav = document.createElement('div');
+    cav.className = 'box-caveat';
+    cav.innerHTML = `<b>Confirmar antes da visita:</b> ${item.caveat}`;
+    art.appendChild(cav);
+
+    if (item.dup_note) {
+      const dup = document.createElement('div');
+      dup.className = 'box-dup';
+      dup.innerHTML = `<b>Duplicata / Arbitragem:</b> ${item.dup_note}`;
+      art.appendChild(dup);
+    }
+
+    const idxBar = document.createElement('div');
+    idxBar.className = 'index-bar num';
+    idxBar.innerHTML = `<span>Índice custo em 5 anos por m²</span><b>${money(item.idx5)}/m²</b>`;
+    art.appendChild(idxBar);
+
+    const ctaRow = document.createElement('div');
+    ctaRow.className = 'cta-row';
+    item.links.forEach((lk, idx) => {
+      const a = document.createElement('a');
+      a.href = lk.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.className = idx === 0 ? 'btn btn-primary' : 'btn btn-sec';
+      a.textContent = idx === 0 ? `Ver no ${lk.label} ↗` : `${lk.label} ↗`;
+      ctaRow.appendChild(a);
+    });
+    art.appendChild(ctaRow);
+
+    const decRow = document.createElement('div');
+    decRow.className = 'dec-row';
+    const bKeep = document.createElement('button');
+    bKeep.type = 'button';
+    bKeep.className = 'btn-keep';
+    bKeep.textContent = dec === 'keep' ? '★ Priorizado' : '☆ Priorizar';
+    bKeep.addEventListener('click', () => setDecision(item.uid, 'keep'));
+    const bDrop = document.createElement('button');
+    bDrop.type = 'button';
+    bDrop.className = 'btn-drop';
+    bDrop.textContent = dec === 'drop' ? '↺ Restaurar' : '✕ Descartar';
+    bDrop.addEventListener('click', () => setDecision(item.uid, 'drop'));
+    decRow.append(bKeep, bDrop);
+    art.appendChild(decRow);
+
+    return art;
+  }));
+}
+
+function renderHonorable() {
+  const host = document.getElementById('honorableGrid');
+  host.replaceChildren(...DATA.honorable.map(hm => {
+    const card = document.createElement('article');
+    card.className = 'hm-card';
+    card.innerHTML = `
+      <span class="hm-role">${hm.role}</span>
+      <h3>${hm.headline}</h3>
+      <div class="gallery"></div>
+      <p class="num"><strong>${money(hm.preco)}</strong> · ${hm.area} m² · Cond. ${money(hm.condominio)} · IPTU ${hm.iptu} · 5 anos: <strong>${money(hm.idx5)}/m²</strong></p>
+      <p>${hm.why}</p>
+      <div class="cta-row" style="margin-top:auto"></div>
+    `;
+    const g = card.querySelector('.gallery');
+    hm.photos.forEach((src, idx) => {
+      g.appendChild(makeImg(src, hm.headline, hm.photos, idx, hm.headline));
+    });
+    const links = card.querySelector('.cta-row');
+    hm.links.slice(0, 2).forEach((lk, i) => {
+      const a = document.createElement('a');
+      a.href = lk.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.className = i === 0 ? 'btn btn-primary' : 'btn btn-sec';
+      a.textContent = `${lk.label} ↗`;
+      links.appendChild(a);
+    });
+    return card;
+  }));
+}
+
+function renderTables() {
+  document.getElementById('compBody').replaceChildren(...DATA.top15.map(item => {
+    const tr = document.createElement('tr');
+    tr.className = 'num';
+    tr.innerHTML = `
+      <td><strong>#${String(item.rank).padStart(2, '0')}</strong></td>
+      <td><strong>${item.bairro}</strong><br><span style="color:var(--ink-muted);font-size:0.77rem">${item.headline.split('·').slice(1).join('·').trim()}</span></td>
+      <td><strong>${money(item.preco)}</strong></td>
+      <td>${item.area} m²</td>
+      <td>${money(item.m2)}</td>
+      <td>${money(item.condominio)}</td>
+      <td>${item.iptu}</td>
+      <td><strong>${money(item.idx5)}</strong></td>
+      <td>${item.suites_display}</td>
+      <td>${item.andar_display}</td>
+      <td><a class="tbl-link" href="${item.links[0].url}" target="_blank" rel="noopener noreferrer">Abrir ↗</a></td>
+    `;
+    return tr;
+  }));
+
+  document.getElementById('auditBody').replaceChildren(...DATA.oldAudit.map(([pos, uid, price, verdict, reason]) => {
+    const tr = document.createElement('tr');
+    const cls = verdict.includes('ERRO') || verdict.includes('Descartad') ? 'st-bad' : (verdict.includes('Substituído') ? 'st-ok' : 'st-warn');
+    tr.innerHTML = `
+      <td><strong>${pos}</strong></td>
+      <td><code>${uid}</code></td>
+      <td class="num">${price}</td>
+      <td><span class="status-pill ${cls}">${verdict}</span></td>
+      <td>${reason}</td>
+    `;
+    return tr;
+  }));
+
+  document.getElementById('dupBody').replaceChildren(...DATA.duplicates.map(d => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><strong>${d.imovel}</strong></td>
+      <td><strong>${d.melhor_preco}</strong><br><code>${d.melhor_uid}</code></td>
+      <td>${d.outros}</td>
+      <td><span class="status-pill st-ok">${d.economia}</span></td>
+      <td><a class="tbl-link" href="${d.melhor_url}" target="_blank" rel="noopener noreferrer">Menor preço ↗</a></td>
+    `;
+    return tr;
+  }));
+
+  document.getElementById('trapsGrid').replaceChildren(...DATA.traps.map(t => {
+    const div = document.createElement('article');
+    div.className = 'trap-card';
+    div.innerHTML = `<b>${t.title}</b><span class="trap-ref">${t.ref}</span><div>${t.detail}</div>`;
+    return div;
+  }));
+}
+
+document.getElementById('sortSelect').addEventListener('change', e => {
+  activeSort = e.target.value;
+  renderCards();
+});
+
+renderWinner();
+renderFilters();
+renderCards();
+renderHonorable();
+renderTables();
+</script>
+</body>
+</html>
